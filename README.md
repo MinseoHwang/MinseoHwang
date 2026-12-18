@@ -66,3 +66,4 @@ Remy 설계 사례는 프로젝트의 구현 설명입니다. 본인 작성 이�
 - **KT AIVLE School Dean’s List 우수수료생 선정** · 개인
 - **KT AIVLE School 빅프로젝트 우수상** · FinAudit 팀
 - **AICE Associate** · 2026.04.25 취득
+- **SQL 개발자(SQLD)** · 2026.12.04 취득
